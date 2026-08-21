@@ -49,12 +49,12 @@
 
         <div class="quick-stats">
           <div>
-            <strong>7+</strong>
+            <strong>11+</strong>
             <small>GitHub repos</small>
           </div>
 
           <div>
-            <strong>3+</strong>
+            <strong>2+</strong>
             <small>Web projects</small>
           </div>
 
