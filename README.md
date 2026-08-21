@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <script src="filename.js"></script>
   <header class="site-header">
     <a class="logo" href="index.html">Santosh<span>.</span></a>
 
